@@ -1,0 +1,410 @@
+{
+  "total_tests": 12,
+  "passed_tests": 12,
+  "failed_tests": 0,
+  "success_rate": 100.0,
+  "test_results": [
+    {
+      "test": "API Root Endpoint",
+      "success": true,
+      "details": "",
+      "response_data": {
+        "message": "Shooting Range API",
+        "version": "1.0"
+      }
+    },
+    {
+      "test": "Get Catalogs",
+      "success": true,
+      "details": "",
+      "response_data": [
+        {
+          "name": "\u0417\u0431\u0440\u043e\u044f",
+          "image": "https://images.unsplash.com/photo-1617619667494-6b3f51ce58a7?w=400",
+          "is_visible": true,
+          "is_product": true,
+          "id": "1dd06823-5675-4950-8fd2-c55084606284",
+          "created_at": "2026-04-15T09:18:40.537000",
+          "updated_at": "2026-04-15T09:18:40.537000"
+        },
+        {
+          "name": "\u0410\u043c\u0443\u043d\u0456\u0446\u0456\u044f",
+          "image": "https://images.pexels.com/photos/6092074/pexels-photo-6092074.jpeg?w=400",
+          "is_visible": true,
+          "is_product": true,
+          "id": "7d1bb2bc-769a-44f2-a866-6aad0ef49950",
+          "created_at": "2026-04-15T09:18:40.537000",
+          "updated_at": "2026-04-15T09:18:40.537000"
+        },
+        {
+          "name": "\u0422\u0440\u0435\u043d\u0443\u0432\u0430\u043d\u043d\u044f",
+          "image": "https://images.unsplash.com/photo-1619760563678-02e23d15f69f?w=400",
+          "is_visible": true,
+          "is_product": true,
+          "id": "48f9af1f-8c29-437f-9306-6e94171a3126",
+          "created_at": "2026-04-15T09:18:40.537000",
+          "updated_at": "2026-04-15T09:18:40.537000"
+        },
+        {
+          "name": "\u0410\u043a\u0441\u0435\u0441\u0443\u0430\u0440\u0438",
+          "image": "https://images.pexels.com/photos/5202416/pexels-photo-5202416.jpeg?w=400",
+          "is_visible": true,
+          "is_product": true,
+          "id": "e3a03c9c-5486-45fa-bd47-e3cdcf8cb233",
+          "created_at": "2026-04-15T09:18:40.537000",
+          "updated_at": "2026-04-15T09:18:40.537000"
+        }
+      ]
+    },
+    {
+      "test": "Get Products",
+      "success": true,
+      "details": "",
+      "response_data": [
+        {
+          "catalog_id": "1dd06823-5675-4950-8fd2-c55084606284",
+          "name": "\u041f\u0456\u0441\u0442\u043e\u043b\u0435\u0442 Glock 17",
+          "description": "\u041d\u0430\u043f\u0456\u0432\u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u043d\u0438\u0439 \u043f\u0456\u0441\u0442\u043e\u043b\u0435\u0442 \u043a\u0430\u043b\u0456\u0431\u0440\u0443 9\u043c\u043c. \u0406\u0434\u0435\u0430\u043b\u044c\u043d\u0438\u0439 \u0434\u043b\u044f \u0442\u0440\u0435\u043d\u0443\u0432\u0430\u043d\u044c \u0442\u0430 \u0441\u043f\u043e\u0440\u0442\u0438\u0432\u043d\u043e\u0457 \u0441\u0442\u0440\u0456\u043b\u044c\u0431\u0438.",
+          "price_uah": 25000.0,
+          "discount_percent": 10.0,
+          "quantity": 5,
+          "weight": "625\u0433",
+          "color": "\u0427\u043e\u0440\u043d\u0438\u0439",
+          "is_visible": true,
+          "main_image": "https://images.unsplash.com/photo-1595590424283-b8f17842773f?w=400",
+          "additional_images": [],
+          "id": "31f46da8-9ef1-437c-bc4c-3fe09c258225",
+          "created_at": "2026-04-15T09:18:40.548000",
+          "updated_at": "2026-04-15T09:18:40.548000"
+        },
+        {
+          "catalog_id": "7d1bb2bc-769a-44f2-a866-6aad0ef49950",
+          "name": "\u041d\u0430\u0431\u0456\u0440 \u043f\u0430\u0442\u0440\u043e\u043d\u0456\u0432 9\u043c\u043c (50 \u0448\u0442)",
+          "description": "\u0412\u0438\u0441\u043e\u043a\u043e\u044f\u043a\u0456\u0441\u043d\u0456 \u043f\u0430\u0442\u0440\u043e\u043d\u0438 \u043a\u0430\u043b\u0456\u0431\u0440\u0443 9x19\u043c\u043c \u0434\u043b\u044f \u0442\u0440\u0435\u043d\u0443\u0432\u0430\u043b\u044c\u043d\u043e\u0457 \u0441\u0442\u0440\u0456\u043b\u044c\u0431\u0438.",
+          "price_uah": 800.0,
+          "discount_percent": 0.0,
+          "quantity": 100,
+          "weight": null,
+          "color": null,
+          "is_visible": true,
+          "main_image": "https://images.unsplash.com/photo-1610165540008-bf28446d5cb8?w=400",
+          "additional_images": [],
+          "id": "9bebc4a1-0327-45c0-8c25-3857da2f5b22",
+          "created_at": "2026-04-15T09:18:40.548000",
+          "updated_at": "2026-04-15T09:18:40.548000"
+        },
+        {
+          "catalog_id": "e3a03c9c-5486-45fa-bd47-e3cdcf8cb233",
+          "name": "\u0417\u0430\u0445\u0438\u0441\u043d\u0456 \u043d\u0430\u0432\u0443\u0448\u043d\u0438\u043a\u0438",
+          "description": "\u041f\u0440\u043e\u0444\u0435\u0441\u0456\u0439\u043d\u0456 \u0437\u0430\u0445\u0438\u0441\u043d\u0456 \u043d\u0430\u0432\u0443\u0448\u043d\u0438\u043a\u0438 \u0434\u043b\u044f \u0441\u0442\u0440\u0456\u043b\u044c\u0431\u0438 \u0437 \u0430\u043a\u0442\u0438\u0432\u043d\u0438\u043c \u0448\u0443\u043c\u043e\u043f\u043e\u0434\u0430\u0432\u043b\u0435\u043d\u043d\u044f\u043c.",
+          "price_uah": 1500.0,
+          "discount_percent": 15.0,
+          "quantity": 20,
+          "weight": null,
+          "color": "\u0417\u0435\u043b\u0435\u043d\u0438\u0439",
+          "is_visible": true,
+          "main_image": "https://images.pexels.com/photos/9170201/pexels-photo-9170201.jpeg?w=400",
+          "additional_images": [],
+          "id": "c0c46b3e-fa56-40bd-b165-ad7ac049cd79",
+          "created_at": "2026-04-15T09:18:40.548000",
+          "updated_at": "2026-04-15T09:18:40.548000"
+        }
+      ]
+    },
+    {
+      "test": "Get Services",
+      "success": true,
+      "details": "",
+      "response_data": [
+        {
+          "catalog_id": "48f9af1f-8c29-437f-9306-6e94171a3126",
+          "name": "\u0406\u043d\u0434\u0438\u0432\u0456\u0434\u0443\u0430\u043b\u044c\u043d\u0435 \u0442\u0440\u0435\u043d\u0443\u0432\u0430\u043d\u043d\u044f",
+          "description": "\u041f\u0435\u0440\u0441\u043e\u043d\u0430\u043b\u044c\u043d\u0435 \u0442\u0440\u0435\u043d\u0443\u0432\u0430\u043d\u043d\u044f \u0437 \u043f\u0440\u043e\u0444\u0435\u0441\u0456\u0439\u043d\u0438\u043c \u0456\u043d\u0441\u0442\u0440\u0443\u043a\u0442\u043e\u0440\u043e\u043c. \u0412\u043a\u043b\u044e\u0447\u0430\u0454 \u0456\u043d\u0441\u0442\u0440\u0443\u043a\u0442\u0430\u0436 \u0437 \u0431\u0435\u0437\u043f\u0435\u043a\u0438 \u0442\u0430 \u0442\u0435\u0445\u043d\u0456\u043a\u0438 \u0441\u0442\u0440\u0456\u043b\u044c\u0431\u0438.",
+          "price_uah": 500.0,
+          "is_visible": true,
+          "has_time_selection": true,
+          "has_duration_selection": true,
+          "has_master_selection": true,
+          "price_depends_on_duration": true,
+          "is_rental": false,
+          "id": "d248b394-4965-4161-b133-df7b6f0742d2",
+          "created_at": "2026-04-15T09:18:40.559000",
+          "updated_at": "2026-04-15T09:18:40.559000"
+        },
+        {
+          "catalog_id": "48f9af1f-8c29-437f-9306-6e94171a3126",
+          "name": "\u0413\u0440\u0443\u043f\u043e\u0432\u0435 \u0437\u0430\u043d\u044f\u0442\u0442\u044f",
+          "description": "\u0413\u0440\u0443\u043f\u043e\u0432\u0435 \u0437\u0430\u043d\u044f\u0442\u0442\u044f \u0434\u043b\u044f 3-5 \u043e\u0441\u0456\u0431 \u0437 \u0456\u043d\u0441\u0442\u0440\u0443\u043a\u0442\u043e\u0440\u043e\u043c. \u0411\u0430\u0437\u043e\u0432\u0438\u0439 \u043a\u0443\u0440\u0441 \u0441\u0442\u0440\u0456\u043b\u044c\u0431\u0438.",
+          "price_uah": 300.0,
+          "is_visible": true,
+          "has_time_selection": true,
+          "has_duration_selection": false,
+          "has_master_selection": true,
+          "price_depends_on_duration": false,
+          "is_rental": false,
+          "id": "aeb5e44c-6d04-4993-b77d-97eb2f569cf1",
+          "created_at": "2026-04-15T09:18:40.560000",
+          "updated_at": "2026-04-15T09:18:40.560000"
+        },
+        {
+          "catalog_id": "48f9af1f-8c29-437f-9306-6e94171a3126",
+          "name": "\u041e\u0440\u0435\u043d\u0434\u0430 \u0434\u043e\u0440\u0456\u0436\u043a\u0438",
+          "description": "\u041e\u0440\u0435\u043d\u0434\u0430 \u0441\u0442\u0440\u0456\u043b\u0435\u0446\u044c\u043a\u043e\u0457 \u0434\u043e\u0440\u0456\u0436\u043a\u0438 \u043d\u0430 \u0433\u043e\u0434\u0438\u043d\u0443. \u0412\u043a\u043b\u044e\u0447\u0430\u0454 \u0431\u0430\u0437\u043e\u0432\u0435 \u043e\u0431\u043b\u0430\u0434\u043d\u0430\u043d\u043d\u044f \u0431\u0435\u0437\u043f\u0435\u043a\u0438.",
+          "price_uah": 200.0,
+          "is_visible": true,
+          "has_time_selection": true,
+          "has_duration_selection": true,
+          "has_master_selection": false,
+          "price_depends_on_duration": true,
+          "is_rental": true,
+          "id": "fb9604cf-bb40-4c68-94fa-42af5c4f7bb8",
+          "created_at": "2026-04-15T09:18:40.560000",
+          "updated_at": "2026-04-15T09:18:40.560000"
+        }
+      ]
+    },
+    {
+      "test": "Get Masters",
+      "success": true,
+      "details": "",
+      "response_data": [
+        {
+          "full_name": "\u041e\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440 \u041f\u0435\u0442\u0440\u0435\u043d\u043a\u043e",
+          "position": "\u0413\u043e\u043b\u043e\u0432\u043d\u0438\u0439 \u0456\u043d\u0441\u0442\u0440\u0443\u043a\u0442\u043e\u0440",
+          "description": "15 \u0440\u043e\u043a\u0456\u0432 \u0434\u043e\u0441\u0432\u0456\u0434\u0443. \u0427\u0435\u043c\u043f\u0456\u043e\u043d \u0423\u043a\u0440\u0430\u0457\u043d\u0438 \u0437 \u043f\u0440\u0430\u043a\u0442\u0438\u0447\u043d\u043e\u0457 \u0441\u0442\u0440\u0456\u043b\u044c\u0431\u0438.",
+          "is_active": true,
+          "id": "a58d9be9-5253-4fa2-ac8e-1b94aa996e69",
+          "service_ids": [
+            "d248b394-4965-4161-b133-df7b6f0742d2",
+            "aeb5e44c-6d04-4993-b77d-97eb2f569cf1"
+          ],
+          "created_at": "2026-04-15T09:18:40.569000"
+        },
+        {
+          "full_name": "\u041c\u0430\u0440\u0456\u044f \u041a\u043e\u0432\u0430\u043b\u0435\u043d\u043a\u043e",
+          "position": "\u0406\u043d\u0441\u0442\u0440\u0443\u043a\u0442\u043e\u0440",
+          "description": "\u0421\u043f\u0435\u0446\u0456\u0430\u043b\u0456\u0437\u0430\u0446\u0456\u044f \u043d\u0430 \u043d\u0430\u0432\u0447\u0430\u043d\u043d\u0456 \u043f\u043e\u0447\u0430\u0442\u043a\u0456\u0432\u0446\u0456\u0432. 7 \u0440\u043e\u043a\u0456\u0432 \u0434\u043e\u0441\u0432\u0456\u0434\u0443.",
+          "is_active": true,
+          "id": "abf6a842-13d5-4a5b-b692-f0d8ffb6e326",
+          "service_ids": [
+            "d248b394-4965-4161-b133-df7b6f0742d2",
+            "aeb5e44c-6d04-4993-b77d-97eb2f569cf1"
+          ],
+          "created_at": "2026-04-15T09:18:40.569000"
+        }
+      ]
+    },
+    {
+      "test": "Get Settings",
+      "success": true,
+      "details": "",
+      "response_data": {
+        "telegram_bot_token": "",
+        "telegram_chat_id": "",
+        "default_language": "uk",
+        "admin_phone1": "",
+        "admin_phone2": "",
+        "admin_phone3": "",
+        "server_address": "",
+        "access_code": ""
+      }
+    },
+    {
+      "test": "Get Loyalty Rules",
+      "success": true,
+      "details": "",
+      "response_data": [
+        {
+          "id": "72648847-3108-4487-a72e-61e8efc294d4",
+          "min_total_amount": 0.0,
+          "bonus_points": 0,
+          "discount_percent": 0.0
+        },
+        {
+          "id": "0ad8e425-bf75-4bd3-86f0-764ceab2d7ba",
+          "min_total_amount": 5000.0,
+          "bonus_points": 50,
+          "discount_percent": 3.0
+        },
+        {
+          "id": "61565555-9ea2-487d-9f7a-4884af577715",
+          "min_total_amount": 15000.0,
+          "bonus_points": 100,
+          "discount_percent": 5.0
+        },
+        {
+          "id": "a99a4ea1-a25f-48d4-a05e-11627e1baa7e",
+          "min_total_amount": 50000.0,
+          "bonus_points": 200,
+          "discount_percent": 10.0
+        }
+      ]
+    },
+    {
+      "test": "User Login/Register",
+      "success": true,
+      "details": "",
+      "response_data": {
+        "phone": "+380501234567",
+        "full_name": "Test User",
+        "id": "536f5e0a-d25e-4e2a-9d4f-ce5e4fa1f008",
+        "registration_date": "2026-04-15T09:20:26.208763",
+        "total_orders_count": 0,
+        "total_orders_amount": 0.0,
+        "bonus_points": 0,
+        "discount_percent": 0.0,
+        "qr_md5": "7938c45f0214a7955136368d5703f53b"
+      }
+    },
+    {
+      "test": "Get User Cart",
+      "success": true,
+      "details": "",
+      "response_data": {
+        "id": "2b1aaf8c-54cf-4168-8bce-ed85f3c87142",
+        "user_id": "536f5e0a-d25e-4e2a-9d4f-ce5e4fa1f008",
+        "items": [],
+        "updated_at": "2026-04-15T09:20:26.396140"
+      }
+    },
+    {
+      "test": "Create Order",
+      "success": true,
+      "details": "",
+      "response_data": {
+        "id": "593a5f97-7c1b-4884-b6ca-409c016c7c66",
+        "user_id": "536f5e0a-d25e-4e2a-9d4f-ce5e4fa1f008",
+        "items": [
+          {
+            "type": "product",
+            "item_id": "test-product-id",
+            "name": "Test Product",
+            "base_price": 100.0,
+            "item_discount_percent": 0.0,
+            "quantity": 1,
+            "duration": null,
+            "master_name": null,
+            "date_time": null,
+            "total_amount": 100.0
+          }
+        ],
+        "total_amount": 100.0,
+        "discount_percent": 0.0,
+        "bonus_points_earned": 0,
+        "status": "new",
+        "created_at": "2026-04-15T09:20:26.525219"
+      }
+    },
+    {
+      "test": "Expo Manifest",
+      "success": true,
+      "details": "Launch URL: https://4b609c9b-18f9-49e4-9650-c5b9be14d1a1.preview.emergentagent.com/node_modules/expo-router/entry.bundle?platform=android&dev=true&hot=false&lazy=true&transform.engine=hermes&transform.bytecode=1&transform.routerRoot=app&unstable_transformProfile=hermes-stable",
+      "response_data": {
+        "id": "b8c7d04a-3826-4836-b9d8-6a29f0443f73",
+        "createdAt": "2026-04-15T09:20:26.646Z",
+        "runtimeVersion": "exposdk:54.0.0",
+        "launchAsset": {
+          "key": "bundle",
+          "contentType": "application/javascript",
+          "url": "https://4b609c9b-18f9-49e4-9650-c5b9be14d1a1.preview.emergentagent.com/node_modules/expo-router/entry.bundle?platform=android&dev=true&hot=false&lazy=true&transform.engine=hermes&transform.bytecode=1&transform.routerRoot=app&unstable_transformProfile=hermes-stable"
+        },
+        "assets": [],
+        "metadata": {},
+        "extra": {
+          "eas": {},
+          "expoClient": {
+            "name": "Shooting Range UA",
+            "slug": "shooting-range-ua",
+            "version": "1.0.0",
+            "orientation": "portrait",
+            "icon": "./assets/images/icon.png",
+            "scheme": "shooting-range-ua",
+            "userInterfaceStyle": "automatic",
+            "newArchEnabled": true,
+            "splash": {
+              "image": "./assets/images/splash.png",
+              "resizeMode": "contain",
+              "backgroundColor": "#1a1a2e"
+            },
+            "ios": {
+              "supportsTablet": true,
+              "bundleIdentifier": "com.hvoya.shootingrangeua"
+            },
+            "android": {
+              "adaptiveIcon": {
+                "foregroundImage": "./assets/images/adaptive-icon.png",
+                "backgroundColor": "#1a1a2e"
+              },
+              "package": "com.hvoya.shootingrangeua",
+              "edgeToEdgeEnabled": true
+            },
+            "web": {
+              "bundler": "metro",
+              "output": "static",
+              "favicon": "./assets/images/favicon.png"
+            },
+            "plugins": [
+              "expo-router",
+              [
+                "expo-splash-screen",
+                {
+                  "image": "./assets/images/splash-icon.png",
+                  "imageWidth": 200,
+                  "resizeMode": "contain",
+                  "backgroundColor": "#1a1a2e"
+                }
+              ]
+            ],
+            "experiments": {
+              "typedRoutes": true
+            },
+            "_internal": {
+              "isDebug": false,
+              "projectRoot": "/app/frontend",
+              "dynamicConfigPath": {},
+              "staticConfigPath": "/app/frontend/app.json",
+              "packageJsonPath": "/app/frontend/package.json",
+              "pluginHistory": {
+                "expo-splash-screen": {
+                  "name": "expo-splash-screen",
+                  "version": "0.30.10"
+                }
+              }
+            },
+            "sdkVersion": "54.0.0",
+            "platforms": [
+              "ios",
+              "android",
+              "web"
+            ],
+            "extra": {
+              "router": {}
+            },
+            "androidStatusBar": {
+              "backgroundColor": "#1a1a2e"
+            },
+            "hostUri": "4b609c9b-18f9-49e4-9650-c5b9be14d1a1.preview.emergentagent.com"
+          },
+          "expoGo": {
+            "debuggerHost": "4b609c9b-18f9-49e4-9650-c5b9be14d1a1.preview.emergentagent.com",
+            "developer": {
+              "tool": "expo-cli",
+              "projectRoot": "/app/frontend"
+            },
+            "packagerOpts": {
+              "dev": true
+            },
+            "mainModuleName": "node_modules/expo-router/entry"
+          },
+          "scopeKey": "@anonymous/shooting-range-ua-f88140b1-dab4-4331-bc96-8895896d7c61"
+        }
+      }
+    },
+    {
+      "test": "Expo Bundle Accessibility",
+      "success": true,
+      "details": "Bundle URL: https://4b609c9b-18f9-49e4-9650-c5b9be14d1a1.preview.emergentagent.com/node_modules/expo-router/entry.bundle?platform=android&dev=true&hot=false&lazy=true&transform.engine=hermes&transform.bytecode=1&transform.routerRoot=app&unstable_transformProfile=hermes-stable",
+      "response_data": null
+    }
+  ]
+}
